@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cyber-red: #ff003c;
+  --color-red-violet: #e056fd;
+  --color-term-green: #39ff14;
+}
+
+@layer base {
+  body {
+    @apply bg-black text-term-green m-0 p-0 overflow-x-hidden antialiased;
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  }
+}
+
+.scanlines {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0),
+    rgba(255, 255, 255, 0) 50%,
+    rgba(0, 0, 0, 0.25) 50%,
+    rgba(0, 0, 0, 0.25)
+  );
+  background-size: 100% 4px;
+  pointer-events: none;
+  z-index: 9999;
+}
